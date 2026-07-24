@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Song</title>
+    <script src="edit.js" defer></script>
+</head>
+<body>
+    <a href="index.html">All Songs</a>
+    <a href="add.html">Add Songs</a>
+
+    <div id="error"></div>
+
+    <div>
+        <label>ID: <input type="text" id="songId" readonly></label><br>
+        <label>Title: <input type="text" id="title"></label><br>
+        <label>Artist: <input type="text" id="artist"></label><br>
+        <label>Released: <input type="date" id="released"></label><br>
+        <label>Popularity: <input type="text" id="popularity"></label><br>
+        <label>Genre: <input type="text" id="genre" placeholder="comma,separated,genres"></label><br>
+        <button id="updateBtn">Update Song</button>
+    </div>
+</body>
+</html>
